@@ -510,12 +510,14 @@
    display: flex;
    align-items: center;
    gap: 33px;
+   padding-bottom: 34px;
  }
 
  .suppliers__second_box {
    display: flex;
    align-items: center;
    gap: 34px;
+   padding-bottom: 34px;
  }
 
  .suppliers__there_box {
